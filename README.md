@@ -12,8 +12,7 @@ This project implements an end-to-end **iris recognition** prototype inspired by
 
 ```
 ├── data/                  # Dataset cache (created on first run)
-├── notebooks/
-│   └── iris_recognition_transfer_learning.ipynb
+├── iris_recognition_transfer_learning.ipynb
 ├── scripts/
 │   └── train.py           # CLI entry point mirroring the notebook flow
 ├── src/
